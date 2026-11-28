@@ -31,7 +31,7 @@ Recommended for maintainers of this template:
 - ➕ **Multiple fonts**: use `builder.Use{{FONT_CLASS}}()` to register all, or per-font helpers like `Use{{FONT_CLASS}}Filled()`
 - 🔤 **Strongly-typed glyphs** via `{{FONT_CLASS}}Regular.*`, `{{FONT_CLASS}}Filled.*` (and other styles if present)
 - 🧰 **Helper APIs**: `{{FONT_CLASS}}.Create()` for `FontImageSource`
-- 📱 **Supported targets**: Android, iOS, Mac Catalyst, Windows
+- 📱 **Supported targets**: Android, iOS, Mac Catalyst, Windows, and `net10.0` (for unit test projects and other .NET MAUI backends)
 
 ## 📦 Install
 ```bash
