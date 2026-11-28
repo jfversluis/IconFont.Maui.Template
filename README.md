@@ -15,7 +15,7 @@ This template depends on the shared **`IconFont.Maui.SourceGenerator`** NuGet pa
 
 ## ✨ Features
 
-- 📦 **Drop-in NuGet packaging** – The `IconFont.Maui.Template` library automatically registers the configured font alias for every target (Android, iOS, Mac Catalyst, Windows).
+- 📦 **Drop-in NuGet packaging** – The `IconFont.Maui.Template` library automatically registers the configured font alias for every target (Android, iOS, Mac Catalyst, Windows, and plain `net10.0`).
 - 🧱 **Helper APIs** – Use the `FluentIcons` helper class to reference glyphs and create `FontImageSource` instances in code.
 - ⚙️ **Shared source generator** – `IconFont.Maui.SourceGenerator` parses any TTF or OTF font and emits strongly-typed glyph constants. Published as a separate NuGet so all font packages share the same generator.
 - 🧪 **Sample MAUI app** – `IconFont.Maui.Template.Sample` shows how to consume the library and render icons in XAML without manual font setup.
